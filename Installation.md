@@ -17,7 +17,7 @@ There are two ways of installing the scanner, the easy way with an EXE file and 
    - tesseract needs to go into `deps/tessdata/`
    - platform-tools need to go into `deps/platform-tools`
    - complete tree how the folder should look like are [here](#simple-filefolder-structure)
-4. Configure your Bluestacks instance according to the [instructions](#bluestacks-5-settings)
+4. Configure your Bluestacks instance according to the [instructions](#Emulator-Settings)
 
 ### Usage
 
@@ -64,7 +64,7 @@ There are two ways of installing the scanner, the easy way with an EXE file and 
 4. Open your terminal in this folder and create a venv via `python -m venv venv`
 5. Activate that venv via `./venv/Scripts/activate`
 6. Install the python requirements via `pip install -r requirements_win64.txt`
-7. Configure your Bluestacks instance according to the [instructions](#bluestacks-5-settings)
+7. Configure your Bluestacks instance according to the [instructions](#Emulator-Settings)
 
 ### Usage
 
@@ -96,3 +96,12 @@ There are two ways of installing the scanner, the easy way with an EXE file and 
 ├─ *_scanner_ui.py
 ├─ ...
 ```
+
+## Emulator Settings
+You need to set these options exactly like that (tabs refer to bluestacks):
+
+- Display Tab
+  - Resolution: 1600x900
+  - DPI: Custom (450)
+- Advanced Tab
+  - Android Debug Bride: Turned on
