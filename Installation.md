@@ -1,6 +1,15 @@
 # Installation
 There are two ways of installing the scanner, the easy way with an EXE file and the advanced way where you run the python file directly. If you have no experience with programming, I highly recommend using the simple way.
 
+## Emulator Settings
+You need to set these options exactly like that (tabs refer to bluestacks):
+
+- Display Tab
+  - Resolution: 1600x900
+  - DPI: Custom (450)
+- Advanced Tab
+  - Android Debug Bride: Turned on
+
 ## Simple Installation
 ### Requirements
 
@@ -96,12 +105,3 @@ There are two ways of installing the scanner, the easy way with an EXE file and 
 ├─ *_scanner_ui.py
 ├─ ...
 ```
-
-## Emulator Settings
-You need to set these options exactly like that (tabs refer to bluestacks):
-
-- Display Tab
-  - Resolution: 1600x900
-  - DPI: Custom (450)
-- Advanced Tab
-  - Android Debug Bride: Turned on
